@@ -1,4 +1,6 @@
-// Sources/metal-bindgen/main.swift
+// SPDX-License-Identifier: Apache-2.0
+// Copyright 2025 rebeccajae
+
 import ArgumentParser
 import Foundation
 import Logging
